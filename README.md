@@ -100,24 +100,6 @@ Mine loss was compared with several representative imbalance-aware losses, inclu
 Mine loss does not simply increase the weight of minority classes. Instead, it models the **remaining learning value** of each class during training. Once a class has already received sufficient learning progress, its remaining value decreases, leaving more effective learning capacity for other classes.
 
 ---
-## Environment
-matplotlib                3.10.6 
-
-openpyxl                  3.1.5
-
-python                    3.10.14 
-
-scikit-learn              1.7.1  
-
-scipy                     1.12.0    
-
-torch                     2.3.0+cu118 
-
-torchaudio                2.3.0+cu118
-
-torchvision               0.18.0+cu118  
-
-
 ## Repository Structure
 
 ```text
@@ -217,10 +199,10 @@ The ROI file should be placed in the same directory as `backbone_DRGSA.py` unles
 Create a Python environment and install the required packages:
 
 ```bash
-pip install torch torchvision numpy scipy matplotlib tqdm openpyxl
+pip install torch==2.3.0+cu118 torchvision==0.18.0+cu118 scipy==1.12.0 matplotlib==3.10.6 openpyxl==3.1.5
 ```
 
-The code was written with PyTorch and torchvision backbones. CUDA is recommended but not required.
+The code was written with PyTorch and torchvision backbones. python=3.10.14.
 
 ---
 
